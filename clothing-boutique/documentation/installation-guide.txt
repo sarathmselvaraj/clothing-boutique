@@ -1,0 +1,11 @@
+Installation Guide
+==================
+
+1. Download and unzip the clothing-boutique folder.
+2. Open the folder in VS Code or any code editor.
+3. Open pages/index.html in your browser.
+4. To deploy, upload the full folder to your hosting server.
+5. Make sure assets/css and assets/js paths are not changed.
+
+Recommended editor: VS Code
+Recommended browser: Chrome, Edge, Firefox

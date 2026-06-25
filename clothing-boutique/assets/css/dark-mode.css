@@ -1,0 +1,20 @@
+body.dark-mode {
+  --bg: #141014;
+  --surface: #211920;
+  --text: #f8eef1;
+  --muted: #cbbbc0;
+  --border: #3d2c33;
+  --secondary: #3a252d;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-mode .header {
+  background: rgba(20, 16, 20, 0.92);
+}
+
+body.dark-mode .hero,
+body.dark-mode .page-hero,
+body.dark-mode .error-page,
+body.dark-mode .coming-page {
+  background: linear-gradient(120deg, #141014, #211920, #3a252d);
+}

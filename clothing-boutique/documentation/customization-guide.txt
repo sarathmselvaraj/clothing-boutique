@@ -1,0 +1,27 @@
+Customization Guide
+===================
+
+Colors:
+- Open assets/css/style.css
+- Edit CSS variables inside :root
+- Main color variable: --primary
+
+Dark Mode:
+- Dark mode overrides are available in assets/css/dark-mode.css
+- Toggle button uses JavaScript and localStorage
+
+RTL Mode:
+- RTL support is available in assets/css/rtl.css
+- Toggle button adds/removes the rtl class on body
+
+Images:
+- Current images use Unsplash URL links
+- Replace image src URLs with your own images inside assets/images
+
+Content:
+- Edit page text directly inside pages/*.html
+- Main homepage is pages/index.html
+
+Forms:
+- Basic front-end validation is handled in assets/js/main.js
+- Backend email sending is not included

@@ -1,0 +1,7 @@
+body.rtl { direction: rtl; text-align: right; }
+body.rtl .nav-menu { padding-right: 0; }
+body.rtl .table th, body.rtl .table td { text-align: right; }
+@media (max-width: 900px) {
+  body.rtl .nav-menu { right: auto; left: -100%; border-left: 0; border-right: 1px solid var(--border); }
+  body.rtl .nav-menu.show { left: 0; }
+}

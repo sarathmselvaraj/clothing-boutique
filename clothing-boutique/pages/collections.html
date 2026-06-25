@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Collections - Clothing boutique responsive HTML template">
+    <title>Collections | StyleHUB Boutique</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container nav"><a class="logo" href="index.html">StyleHUB </a>
+            <nav class="nav-menu"><a href="index.html">Home</a><a href="about.html">About</a><a
+                    href="collections.html">Collections</a><a href="lookbook.html">Lookbook</a><a
+                    href="size-guide.html">Size Guide</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions"><button class="icon-btn" data-dark-toggle
+                    title="Toggle Dark Mode">☾</button><button class="icon-btn" data-rtl-toggle
+                    title="RTL">RTL</button><button class="menu-toggle">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Collections</h1>
+                <p class="muted">Filter products by gender, occasion, and style.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container"><input class="form-control" data-search placeholder="Search products...">
+                <div class="filters"><button class="filter-btn active" data-filter="all">All</button><button
+                        class="filter-btn" data-filter="women">Women</button><button class="filter-btn"
+                        data-filter="men">Men</button><button class="filter-btn"
+                        data-filter="occasion">Occasion</button></div>
+                <div class="grid grid-4">
+                    <article class="card product-card" data-category="women" data-search-item><img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+                            alt="Dress">
+                        <div class="card-body">
+                            <h3>Floral Dress</h3>
+                            <p class="price">₹1,899</p><a href="product-details.html">View Details</a>
+                        </div>
+                    </article>
+                    <article class="card product-card" data-category="men" data-search-item><img
+                            src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=80"
+                            alt="Shirt">
+                        <div class="card-body">
+                            <h3>Classic Shirt</h3>
+                            <p class="price">₹1,299</p><a href="product-details.html">View Details</a>
+                        </div>
+                    </article>
+                    <article class="card product-card" data-category="occasion" data-search-item><img
+                            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+                            alt="Party Wear">
+                        <div class="card-body">
+                            <h3>Party Wear Set</h3>
+                            <p class="price">₹2,499</p><a href="product-details.html">View Details</a>
+                        </div>
+                    </article>
+                    <article class="card product-card" data-category="women" data-search-item><img
+                            src="https://images.unsplash.com/photo-1495385794356-15371f348c31?auto=format&fit=crop&w=900&q=80"
+                            alt="Jacket">
+                        <div class="card-body">
+                            <h3>Denim Jacket</h3>
+                            <p class="price">₹2,199</p><a href="product-details.html">View Details</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>StyleHUB</h3>
+                <p>Modern clothing boutique template for fashion brands, boutiques, and lifestyle stores.</p>
+            </div>
+            <div>
+                <h4>Pages</h4><a href="collections.html">Collections</a><br><a href="size-guide.html">Size
+                    Guide</a><br><a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h4>Shop</h4><a href="product-details.html">New Arrivals</a><br><a
+                    href="lookbook.html">Lookbook</a><br><a href="blog.html">Style Blog</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Coimbatore, India</p>
+                <p>hello@stylehub.com</p>
+            </div>
+        </div>
+        <div class="container copy">© 2026 StyleHUB. All Rights Reserved.</div>
+    </footer>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

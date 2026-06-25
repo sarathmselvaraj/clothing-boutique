@@ -1,0 +1,10 @@
+Credits
+=======
+
+Template Name: LunaWear Clothing Boutique
+Code: Custom HTML, CSS, JavaScript
+Images: Unsplash image URLs used for demo purpose
+Fonts: System fonts - Arial, Helvetica, sans-serif
+Icons: Unicode symbols used for simple buttons
+
+Before selling or publishing, replace demo images with licensed images.
